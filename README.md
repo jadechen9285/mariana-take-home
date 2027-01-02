@@ -141,3 +141,16 @@ Average of three weather stations on site.
 
 Any time not covered by a downtime row is time the truck was active, or
 wasn't logging at all.
+
+
+## Quick Start
+
+```bash
+# 1. Install dependencies
+uv sync
+
+# 2. Generate all high-resolution figures into figures/
+uv run python src/make_figures.py
+
+# 3. Explore notebooks in order (01 -> 04)
+uv run jupyter lab notebooks/
